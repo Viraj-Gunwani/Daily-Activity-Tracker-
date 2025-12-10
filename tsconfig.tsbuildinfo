@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/components/Chart.tsx","./src/components/HabitManagementModal.tsx","./src/components/HabitTracker.tsx","./src/components/Header.tsx","./src/components/Stats.tsx","./src/utils/calculations.ts","./src/utils/storage.ts"],"version":"5.9.3"}
